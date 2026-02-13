@@ -1,0 +1,188 @@
+:root{
+    --color-red:hsl(4, 100%, 67%);
+    --color-blue-800:hsl(234, 29%, 20%);
+    --color-blue-700:hsl(235, 18%, 26%);
+    --color-grey:hsl(0, 0%,58%);
+    --color-white:hsl(0, 0%, 100%);
+
+    --font-main:'Roboto',sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font-main);
+    background-color: var(--color-blue-700);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main{
+    background-color: var(--color-white);
+    border-radius: 36px;
+    padding: 24px;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.2);
+
+    max-width: 850px;
+    width: 100%;
+
+    display: flex;
+    gap: 40px;
+}
+
+.form-section{
+    padding: 20px 0px 40px 30px;
+    max-width: 450px;
+
+
+}
+
+.form-section h1{
+    color: var(--color-blue-800);
+    display: flex;
+    justify-content: center;
+
+    font-size: 50px;
+}
+
+.form-section p{
+    color: var(--color-grey);
+    display: flex;
+    justify-content: center;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    margin-top: 1.5rem;
+
+}
+
+.benefit-list{
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.benefit-list li {
+    display: flex;            
+    align-items: flex-start;  
+    gap: 16px;                
+    margin-bottom: 12px;      
+}
+
+.benefit-list span{
+    color: var(--color-blue-800);
+    font-weight: 600;
+}
+
+form{
+    margin-top: 2rem;
+    display:flex;
+    flex-direction: column;
+    gap: 24px;
+    
+}
+
+.label-group {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    
+}
+
+.label-group label{
+    color: var(--color-blue-800);
+    font-family: var(--font-main);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.error-message {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-red); 
+    display: none; 
+}
+
+input[type='email']{
+    width: 100%;
+    padding:16px 24px;
+    border-radius: 8px;
+    border: 1px solid var(--color-grey);
+
+    font-size: 16px;
+    color: var(--color-blue-800);
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+input[type="email"]:focus {
+    border-color: var(--color-blue-800);
+    color: var(--color-blue-800);
+}
+
+input.input-error {
+    background-color: hsla(4, 100%, 67%, 0.15); 
+    border-color: var(--color-red);
+    color: var(--color-red);
+}
+
+.subscribe-btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: none;
+    
+    background-color: var(--color-blue-800); 
+    color: var(--color-white);
+    
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.subscribe-btn:hover {
+    background: linear-gradient(90deg, #ff527b, #ff6a3a); 
+    box-shadow: 0px 16px 32px rgba(255, 97, 85, 0.5); 
+}
+
+
+.subscribe-btn:active {
+    transform: scale(0.98); 
+}
+
+.image-section{
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.hidden {
+    display: none !important; 
+
+}
+.success-card {
+    background-color: var(--color-white);
+    border-radius: 36px;
+    padding: 40px;
+    max-width: 450px; 
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.2);
+}
